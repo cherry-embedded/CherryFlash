@@ -17,3 +17,11 @@ CherryFlash is a tiny and beautiful xSPI Serial Flash library.
 - Support nand flash based on custom param table, see **nandflash/devices/nand_chip_param.c**
 - Support levelx port for nand flash
 - Support dhara port for nand flash
+
+## Native-sector storage and Bouffalo port
+
+- [Dhara block device](docs/native-sector.md): caller-owned storage with one
+  NAND main page per logical sector, fixed capacity, explicit recovery and
+  optional operation locking.
+- [Bouffalo LHAL SPI port](port/bouffalo/README.md): synchronous single-line
+  mode 0/3 transport, caller-owned handles and shared-bus transaction locking.
