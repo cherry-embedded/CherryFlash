@@ -17,3 +17,10 @@ CherryFlash 是一个小而美的 xSPI Serial Flash 驱动库。
 - 支持基于自定义参数表的 nand flash，见 **nandflash/devices/nand_chip_param.c**
 - 支持 levelx NAND 适配层
 - 支持 Dhara NAND 适配层
+
+## 原生扇区存储和 Bouffalo 移植
+
+- [Dhara 块设备服务](docs/native-sector.md)：以 NAND 主数据页为逻辑扇区，
+  使用调用者提供的缓冲区，提供固定容量、显式恢复和可选的整次操作锁。
+- [Bouffalo LHAL SPI 移植](port/bouffalo/README.md)：支持同步单线 mode 0/3，
+  由调用者提供设备句柄，并支持共享总线的事务锁。
